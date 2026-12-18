@@ -278,7 +278,7 @@ For bugs and feature requests, open an [issue](https://github.com/pooriaarab/git
 See [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
 ## License
-
+ 
 [MIT](LICENSE)
 
 ## Acknowledgments
